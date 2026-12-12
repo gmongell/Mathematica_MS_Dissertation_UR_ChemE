@@ -1,5 +1,7 @@
 # Mie scattering notebook archive
 
+**[Mongelli Labs problem guide](https://github.com/gmongell/mongelli-labs-wolfram)** · [Small-particle scattering](https://github.com/gmongell/mongelli-labs-wolfram/blob/main/guides/scattering.md)
+
 Mathematica notebooks for spherical-particle scattering, including efficiencies, cross sections, albedo, asymmetry-related plots, and refractive-index/particle-size explorations.
 
 ## Functions and engineering applications
